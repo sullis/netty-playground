@@ -2,18 +2,6 @@
 
 Netty experiments + test suite
 
-# io_uring
-
-Netty provides an io_uring transport for Linux
-(`netty-transport-native-io_uring`). It is an alternative to the NIO and epoll transports.
-
-- Linux only: requires a Linux kernel with io_uring support
-- Native library classifiers: `linux-x86_64` and `linux-aarch_64`
-- Availability check: `IoUring.isAvailable()` and `IoUring.unavailabilityCause()`
-- Video: [io_uring](https://www.youtube.com/watch?v=y4cb39pBp0I)
-- Tests in this project: [IoUringTest](src/test/java/io/github/sullis/netty/playground/IoUringTest.java)
-  and [NettyTransportTest](src/test/java/io/github/sullis/netty/playground/NettyTransportTest.java)
-
 # Netty tech talks
 
 - 2025: [Netty](https://speakerdeck.com/sullis/netty-confoo-montreal-2025-02-27) - Sean Sullivan @ ConFoo Montreal
@@ -50,4 +38,14 @@ Netty provides an io_uring transport for Linux
 - [Netty 4 Optimisation - Sheldon Ip](https://sheldonip.github.io/posts/netty-4-optimisation/)
 - [Maximizing Performance with Netty and Reactive Programming in Java](https://objectcomputing.com/how-we-share/articles/2024/06/27/maximizing-performance-netty-and-reactive-programming-java)
 
-  
+# io_uring
+
+Netty provides an io_uring transport for Linux
+(`netty-transport-native-io_uring`). It is an alternative to the NIO and epoll transports.
+
+- Linux only: requires a Linux kernel with io_uring support
+- Native library classifiers: `linux-x86_64` and `linux-aarch_64`
+- Availability check: `IoUring.isAvailable()` and `IoUring.unavailabilityCause()`
+- Video: [io_uring](https://www.youtube.com/watch?v=y4cb39pBp0I)
+- Tests in this project: [IoUringTest](src/test/java/io/github/sullis/netty/playground/IoUringTest.java)
+  and [NettyTransportTest](src/test/java/io/github/sullis/netty/playground/NettyTransportTest.java)
